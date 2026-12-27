@@ -1,29 +1,27 @@
 # Griffin Clark
 
-I design the context, tools, skills, and philosophy that shape how coding agents
-work, and I build production AI agent systems end to end: the cloud
-infrastructure, the backend runtime, the web app, and the native client.
+I’m Griffin. I build the systems behind coding agents.
 
-**Open to new roles** · [gclark.us](https://gclark.us) · [LinkedIn](https://www.linkedin.com/in/griffin-clark-ai/)
+I’m a full-stack developer focused on the context, tools, skills, and philosophy
+that shape how coding agents work. That means working across product interfaces,
+APIs, databases, cloud infrastructure, memory, and control planes.
 
-## What I'm building
+Whenever I get a question twice, I post about the answer [here](https://gclark.us).
+Have a question? Shoot me a message on
+[LinkedIn](https://www.linkedin.com/in/griffin-clark-ai/) and I'll take a look.
 
-**Theseus**: an investment research workspace powered by AI agents (private codebase)
-- Built solo: 1,250+ commits and 140+ merged PRs since April 2026
-- Python/FastAPI agent runtime on Cloud Run, split into API, worker,
-  long-runner and sandboxed execution services, with Cloud Tasks queues
-- Next.js workspace app and an iPhone companion app
-- Postgres (Cloud SQL) for durable agent runs, with tests that crash the
-  worker mid-run to prove chats and artifacts survive
-- Terraform-managed GCP infrastructure, staged rollouts, cost tuning
+Despite my love for AI, no AI tools are used in the writing of these blogs (as
+you'll be able to tell by my poor grammar and inconsistent post layouts). I'm a
+strong believer is using AI where it's helpful, and doing things the old
+fashioned way when it's not.
 
-## Open source
+**Open to new roles** · [Read my blog](https://gclark.us) · [About me](https://gclark.us/about/) · [LinkedIn](https://www.linkedin.com/in/griffin-clark-ai/)
 
-| Project | What it does | Stack |
-|---|---|---|
-| [codex-airlift](https://github.com/griffinclark/codex-airlift) | Moves coding-agent sessions and their Git work to your own GCP VM and back | Python · Terraform · GCP |
-| [hollyplanner](https://github.com/griffinclark/hollyplanner) | Turns PDF financial plans into a validated, locked Excel workbook | Python · Streamlit · Docker |
-| [openai-inference-meter](https://github.com/griffinclark/openai-inference-meter) | Shows your OpenAI API spend in the macOS menu bar | Swift · SwiftUI |
+## Projects
+
+- **[vbear](https://gclark.us/posts/introducing-vbear/)** (currently in the works): my tool for managing coding agent environments
+- **[gclark.us](https://gclark.us)**: my blog, built with Astro
+- **[Groupify](https://github.com/griffinclark/groupify)**: a mobile app built with React Native (Expo), AWS Amplify and GraphQL
 
 ## Toolbox
 
